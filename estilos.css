@@ -1,0 +1,262 @@
+/* ===== Configuración general ===== */
+body {
+  background: radial-gradient(circle at top left, #e0ebff 0, #e9ecef 40%, #dde4f2 100%);
+  font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+  margin: 0;
+}
+
+/* Contenedor principal */
+.cv-wrapper {
+  max-width: 1100px;
+  margin: 32px auto;
+  background-color: #ffffff;
+  box-shadow: 0 16px 40px rgba(15, 23, 42, 0.15);
+  border-radius: 16px;
+  overflow: hidden;
+  padding: 0;
+}
+
+/* ===== Encabezado ===== */
+.cv-header {
+  padding: 22px 35px 18px 35px;
+  background: linear-gradient(90deg, #0d6efd, #2563eb);
+  color: #ffffff;
+}
+
+.cv-name {
+  font-size: 32px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin-bottom: 0;
+}
+
+.cv-contact p {
+  margin: 0;
+  font-size: 0.9rem;
+}
+
+/* Botón de contacto */
+.contact-btn {
+  border-radius: 999px;
+  font-weight: 600;
+  padding-inline: 14px;
+  transition: transform 0.15s ease, box-shadow 0.15s ease, background-color 0.15s ease;
+}
+
+.contact-btn:hover {
+  background-color: #e2e8f0;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.18);
+}
+
+/* ===== Columnas ===== */
+.cv-left {
+  background: linear-gradient(180deg, #f3f6ff, #eef2ff);
+  border-right: 1px solid #dde2ff;
+  padding: 24px 20px 28px 20px;
+}
+
+.cv-main {
+  padding: 24px 30px 30px 30px;
+}
+
+/* Foto */
+.cv-photo {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #ffffff;
+  box-shadow: 0 8px 18px rgba(15, 23, 42, 0.25);
+}
+
+/* Títulos de sección columna izquierda */
+.cv-section-title {
+  font-size: 0.95rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #1d4ed8;
+  border-bottom: 2px solid #1d4ed8;
+  display: inline-block;
+  padding-bottom: 4px;
+  margin-bottom: 10px;
+}
+
+/* Listas */
+.cv-left ul {
+  padding-left: 18px;
+}
+
+/* Intereses (badges) */
+.badge.rounded-pill {
+  font-size: 0.78rem;
+  font-weight: 600;
+  padding: 4px 10px;
+  background-color: #0d6efd;
+  border: 1px solid rgba(15, 23, 42, 0.12);
+}
+
+.badge.rounded-pill:hover {
+  filter: brightness(1.05);
+}
+
+/* ===== Secciones de la derecha ===== */
+h2.h5 {
+  font-weight: 800;
+  color: #1f2937;
+  letter-spacing: 0.06em;
+}
+
+.job-company {
+  font-weight: 600;
+  color: #1d4ed8;
+}
+
+.job-title {
+  font-weight: 600;
+}
+
+.job-period {
+  font-style: italic;
+  font-size: 0.9rem;
+  color: #6b7280;
+}
+
+.edu-title {
+  font-weight: 600;
+}
+
+.cv-main ul {
+  margin-bottom: 0.5rem;
+}
+
+/* Links */
+a {
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* Badges de estado */
+.badge.bg-warning {
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.badge.bg-success {
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+  .cv-wrapper {
+    margin: 16px;
+  }
+
+  .cv-header {
+    text-align: center;
+  }
+
+  .cv-contact {
+    text-align: center !important;
+    margin-top: 8px;
+  }
+
+  .cv-main {
+    padding: 20px 18px 24px 18px;
+  }
+
+  .cv-left {
+    padding: 20px 18px 24px 18px;
+    border-right: none;
+    border-bottom: 1px solid #dde2ff;
+  }
+
+  .cv-name {
+    font-size: 26px;
+  }
+
+  .contact-btn {
+    margin-top: 6px;
+  }
+}
+
+/* Un poco de animación suave al cargar */
+.cv-wrapper {
+  opacity: 0;
+  transform: translateY(10px);
+  animation: fadeInUp 0.35s ease-out forwards;
+}
+
+@keyframes fadeInUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.section-main-title {
+  font-size: 1rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: #111827;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  position: relative;
+  padding-bottom: 4px;
+}
+
+.section-main-title::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  height: 3px;
+  width: 64px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #2563eb, #22c55e);
+}
+/* Cards de experiencia y formación */
+.cv-main section > article {
+  padding: 10px 12px;
+  border-radius: 10px;
+  transition: background-color 0.15s ease, box-shadow 0.15s ease, transform 0.15s ease;
+}
+
+.cv-main section > article:not(:last-child) {
+  margin-bottom: 10px;
+}
+
+.cv-main section > article:hover {
+  background-color: #f3f4ff;
+  box-shadow: 0 6px 14px rgba(15, 23, 42, 0.12);
+  transform: translateY(-2px);
+}
+/* ===== Versión para imprimir ===== */
+@media print {
+  body {
+    background: #ffffff !important;
+  }
+
+  .cv-wrapper {
+    box-shadow: none !important;
+    margin: 0;
+    border-radius: 0;
+  }
+
+  .cv-header {
+    border-bottom: 1px solid #e5e7eb;
+  }
+
+  .contact-btn {
+    display: none; /* No tiene sentido en papel */
+  }
+}
+
+
